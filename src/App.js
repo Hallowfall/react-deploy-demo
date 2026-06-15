@@ -10,15 +10,6 @@ function App() {
           2403040094
         </p>
 
-        <input
-          type="text"
-          placeholder="Masukkan nama..."
-          className="input"
-        />
-
-        <button className="button">
-          Simpan
-        </button>
       </div>
     </div>
   );
