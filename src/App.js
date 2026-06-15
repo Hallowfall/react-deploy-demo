@@ -1,23 +1,25 @@
-import logo from './logo.svg';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
+    <div className="container">
+      <div className="card">
+        <h1>React Deployment</h1>
+        <p>Aplikasi sederhana React Deployment</p>
+        <p>Faizal Daffa Pramudya
+          2403040094
         </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+
+        <input
+          type="text"
+          placeholder="Masukkan nama..."
+          className="input"
+        />
+
+        <button className="button">
+          Simpan
+        </button>
+      </div>
     </div>
   );
 }
